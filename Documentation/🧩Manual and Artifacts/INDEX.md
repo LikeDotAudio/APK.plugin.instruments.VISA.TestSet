@@ -8,6 +8,7 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | Architecture — INSTRUMENT.TestSet |
+| [INTERFACES.md](INTERFACES.md) | APK.plugin.instruments.VISA.TestSet — interfaces and deployment |
 | [SDK.md](SDK.md) | SDK — INSTRUMENT.TestSet |
 | [SMOKE.md](SMOKE.md) | Smoke test — INSTRUMENT.TestSet |
 | [SDK/](SDK/) | folder |
