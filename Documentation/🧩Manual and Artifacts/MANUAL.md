@@ -62,6 +62,6 @@ The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
 ## Limits
 
-- No TestSet library declares a trace query, so no trace is recorded (ROAD-3559).
+- No TestSet library declares a trace query, so the system records no trace (ROAD-3559).
 - The E5515C commands are mostly unverified.
 - The virtual set makes synthetic numbers. Do not use them as measurements.
