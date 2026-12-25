@@ -44,9 +44,9 @@ To run the virtual test set, use these steps.
 
 The first tab has CONNECT CALL, END CALL and a speech echo switch.
 
-![The E5515C panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.](../%F0%9F%93%B8Shots/panel-E5515C.png)
+![The E5515C panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.](../%F0%9F%93%B8Shots/panel-E5515C.png)
 
-*The E5515C panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.*
+*The E5515C panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.*
 
 The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
@@ -63,5 +63,5 @@ The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 ## Limits
 
 - No TestSet library declares a trace query, so the system records no trace (ROAD-3559).
-- The E5515C commands are mostly unverified.
+- Most E5515C commands have no verification.
 - The virtual set makes synthetic numbers. Do not use them as measurements.
