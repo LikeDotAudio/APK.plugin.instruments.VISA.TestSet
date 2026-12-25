@@ -1,5 +1,7 @@
 # Contracts: INSTRUMENT.TestSet
 
+Every entry, one by one: [Command tables](COMMAND-TABLES.md).
+
 ← [Repo README](../../README.md)
 
 Paths that start with `_komand/` or name another stack are in the parent repository or in the APK.audio tree. Line numbers are as of this page.
